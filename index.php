@@ -9,10 +9,8 @@
  * file that was distributed with this source code.
  */
 
-define('FLARUM_START', microtime(true));
-
 require 'vendor/autoload.php';
 
-$server = new Flarum\Server\WebServer(__DIR__);
+$server = new Flarum\Forum\Server(__DIR__);
 
 $server->listen();
